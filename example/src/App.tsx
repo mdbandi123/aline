@@ -1,20 +1,6 @@
-import { Text, View, StyleSheet } from 'react-native';
-import { multiply } from 'aline';
-
-const result = multiply(3, 7);
+import { View } from 'react-native';
 
 export default function App() {
-  return (
-    <View style={styles.container}>
-      <Text>Result: {result}</Text>
-    </View>
-  );
+  // TODO: Add storybook example app
+  return <View />;
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
