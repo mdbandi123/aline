@@ -32,7 +32,7 @@
     "!**/.*"
   ],
   "scripts": {
-    "example": "yarn workspace aline-example",
+    "storybook": "yarn workspace aline-storybook",
     "test": "jest",
     "typecheck": "tsc",
     "lint": "eslint \"**/*.{js,ts,tsx}\"",
@@ -87,13 +87,13 @@
     "react-native": "*"
   },
   "workspaces": [
-    "example"
+    "storybook"
   ],
   "packageManager": "yarn@3.6.1",
   "jest": {
     "preset": "react-native",
     "modulePathIgnorePatterns": [
-      "<rootDir>/example/node_modules",
+      "<rootDir>/storybook/node_modules",
       "<rootDir>/lib/"
     ]
   },
